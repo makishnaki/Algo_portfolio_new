@@ -24,7 +24,7 @@
 | Функция | Прогноз | Рост при удвоении | Сложность по замеру |
 |---|---|---|---|
 | `window_sum_slices` | O(n²) | 4,14 | O(n²) |
-| `window_sum_shift` | O(n): один проход | 1,96 | O(n) |
+| `window_sum_shift` | O(n): один проход | 1,99 | O(n) |
 | `merge_intervals` | О(n log n) | 2,27 | О(n) |
 | `unique_in_order_list` | O(n) | 4,12 | О(n^2) |
 | `unique_in_order_set` | O(n) | 1,49 | O(n) |
