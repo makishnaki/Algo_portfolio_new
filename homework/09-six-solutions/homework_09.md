@@ -50,7 +50,7 @@
 
 ## 3. Гонка
 
-![Тесты и вывод гонки](screens/01-tests.png)
+![Тесты и вывод гонки](https://github.com/makishnaki/Algo_portfolio_new/blob/main/homework/09-six-solutions/screens/01_tests.png)
 
 Совпала ли гонка с вашей таблицей: у каких решений время растёт вместе с k: да, время растет вместе с k у А и В тк у них О(n*k), а у остальных О(n) не зависит от k
 
